@@ -41,3 +41,5 @@ This project focuses on analyzing Superstore sales data to understand business p
 
 ## Project Objective
 To transform raw sales data into meaningful insights and support data-driven business decisions through data analysis and visualization.
+## Dashboard Preview
+![Power BI Dashboard](dashboard_screenshot.png)
